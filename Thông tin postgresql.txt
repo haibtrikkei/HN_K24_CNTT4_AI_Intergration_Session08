@@ -1,0 +1,65 @@
+BƯỚC 1: Ghi thông tin kết nối với Postgresql trên supabase
+
+host: aws-0-ap-northeast-2.pooler.supabase.com
+post: 6543
+username: postgres.bnbwjjfitwhscvatwfwh
+password: Rikkeiedu123@
+database: postgres
+
+BƯỚC 2: TẠO PROJECT VÀ THÊM VÀO CÁC THƯ VIỆN
+
+Các thư viện:
+1. Spring Boot Dev Tool
+2. Lombok
+3. Spring web
+4. Spring Data JPA
+5. Postgresql Driver
+6. OpenAI
+7. Tika Document Reader
+8. PG Vector Database
+
+BƯỚC 3: CẤU HÌNH PROJECT
+
+Cấu hình:
+1. Cấu hình kết nối csdl:
+	driver-class-name
+	url
+	username
+	password
+
+2. Cấu hình jpa:
+	ddl-auto
+	dialect
+	
+3. Cấu hình AI:
+	Cấu hình AI chat
+	Cấu hình AI Embedding
+
+4. Cấu hình pgvector database
+
+BƯỚC 4: TẠO CẤU TRÚC PHÂN LỚP
+	Tạo đầy đủ các package theo các phân lớp
+
+BƯỚC 5: TẠO CÁC ENTITY 
+	Tạo hết các entity theo yêu cầu đề bài
+
+-> CHẠY THỬ BƯỚC NÀY: Nếu không lỗi thì sẽ tạo được hết các bảng trên postgresql
+
+BƯỚC 6: TẠO CÁC REPOSIROTY
+	Tạo hết các reposiroty cho các ORM
+
+BƯỚC 7: CÀI ĐẶT CHỨC NĂNG ĐỂ VECTOR HÓA FILE DỮ LIỆU HUẤN LUYỆN
+	Cài đặt lớp IngestionService
+
+BƯỚC 8: CÀI ĐẶT RESTCONTROLER ĐỂ CUNG CẤP ENDPOINT CHẠY INGEST DOCUMENT
+
+	-> Chạy thử chức năng ingest document
+
+
+HƯỚNG DẪN SỬ DỤNG COMMAND LINE RUNNER ĐỂ KHỞI TẠO DỮ LIỆU BAN ĐẦU CHO CÁC TABLE MAP VỚI ORM
+
+HƯỚNG DẪN CÀI TOOL ĐỂ AI SỬ DỤNG
+1. Cấu hình ChatMemory
+2. Cài đặt lớp Service
+3. Đăng ký thành Tool cho AI
+4. Cài đặt endpoint chat
